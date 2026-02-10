@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio | ValidPoint Solutions</title>
+  <meta name="description" content="Explore ValidPoint Solutions portfolio: websites, web applications, and mobile apps published on the Play Store." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="ValidPoint Solutions Logo" />
+        <div class="name">
+          <strong>ValidPoint Solutions</strong>
+          <span>Digital & Business Solutions</span>
+        </div>
+      </a>
+
+      <div class="nav-links">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="services.html">Services</a>
+        <a data-nav href="development.html">Development</a>
+        <a data-nav href="about.html">About</a>
+        <a data-nav href="industries.html">Industries</a>
+        <a data-nav href="portfolio.html">Portfolio</a>
+        <a data-nav href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <a class="btn btn-outline" data-whatsapp data-message="Hi ValidPoint Solutions, I’d like to request a quote.">WhatsApp</a>
+        <a class="btn btn-primary" href="contact.html">Start a Project</a>
+        <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a data-nav href="index.html">Home</a>
+      <a data-nav href="services.html">Services</a>
+      <a data-nav href="development.html">Development</a>
+      <a data-nav href="about.html">About</a>
+      <a data-nav href="industries.html">Industries</a>
+      <a data-nav href="portfolio.html">Portfolio</a>
+      <a data-nav href="contact.html">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="reveal">
+        <div class="kicker">Portfolio</div>
+        <h1 class="h1">Projects & case studies</h1>
+        <p class="lead">A selection of websites and applications built for real users. Click any project to view details.</p>
+      </div>
+
+      <div id="portfolioGrid" class="port-grid" style="margin-top: 22px;"></div>
+
+      <div class="cta-banner reveal" style="margin-top: 22px;">
+        <div>
+          <h3>Want something like this?</h3>
+          <p class="p">We’ll propose a clean plan and timeline for your project.</p>
+        </div>
+        <div style="display:flex; gap: 10px; flex-wrap: wrap;">
+          <a class="btn btn-primary" href="contact.html">Start a Project</a>
+          <a class="btn btn-outline" data-whatsapp data-message="Hi ValidPoint Solutions, I saw your portfolio and I’d like to build something similar.">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+   </section>
+
+  <div class="mid-divider"></div>
+</main>
+
+<!-- Modal -->
+<div id="projectModal" class="modal" aria-hidden="true">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-label="Project details">
+    <div class="modal-head">
+      <strong id="modalTitle">Project</strong>
+      <button id="modalClose" class="icon-btn" aria-label="Close modal">✕</button>
+    </div>
+
+    <div class="modal-body">
+      <div class="modal-media">
+        <img id="modalImage" src="" alt="Project preview" />
+      </div>
+      <div class="modal-info">
+        <div style="display:flex; gap: 10px; flex-wrap: wrap;">
+          <span id="modalType" class="badge"></span>
+          <span id="modalIndustry" class="badge"></span>
+          <span id="modalStatus" class="badge orange"></span>
+        </div>
+
+        <p id="modalDesc" class="p" style="margin-top: 10px;"></p>
+
+        <div class="modal-actions" id="modalActions"></div>
+
+        <div class="notice" style="margin-top: 14px;">
+          <strong>Note:</strong> Some projects may be private. For those, we show visuals and summaries without public links.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> ValidPoint Solutions. All rights reserved.</span>
+      <span><a href="mailto:hello@validpointsolutions.com">hello@validpointsolutions.com</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<script src="js/data.js"></script>
+<script src="js/portfolio.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

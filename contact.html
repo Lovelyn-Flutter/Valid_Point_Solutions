@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact | ValidPoint Solutions</title>
+  <meta name="description" content="Contact ValidPoint Solutions to request a quote or start a project. Send a message via EmailJS or chat directly on WhatsApp." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="ValidPoint Solutions Logo" />
+        <div class="name">
+          <strong>ValidPoint Solutions</strong>
+          <span>Digital & Business Solutions</span>
+        </div>
+      </a>
+
+      <div class="nav-links">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="services.html">Services</a>
+        <a data-nav href="development.html">Development</a>
+        <a data-nav href="about.html">About</a>
+        <a data-nav href="industries.html">Industries</a>
+        <a data-nav href="portfolio.html">Portfolio</a>
+        <a data-nav href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <a class="btn btn-outline" data-whatsapp data-message="Hi ValidPoint Solutions, I’d like to request a quote.">WhatsApp</a>
+        <a class="btn btn-primary" href="#form">Send Message</a>
+        <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a data-nav href="index.html">Home</a>
+      <a data-nav href="services.html">Services</a>
+      <a data-nav href="development.html">Development</a>
+      <a data-nav href="about.html">About</a>
+      <a data-nav href="industries.html">Industries</a>
+      <a data-nav href="portfolio.html">Portfolio</a>
+      <a data-nav href="contact.html">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="reveal">
+        <div class="kicker">Contact</div>
+        <h1 class="h1">Let’s talk about your project</h1>
+        <p class="lead">Send us a message or chat directly on WhatsApp. We respond with a clear next step.</p>
+      </div>
+
+      <div class="split" style="margin-top: 22px;">
+        <!-- Contact form -->
+        <div class="panel reveal" id="form">
+          <h2 class="h2">Send a message</h2>
+          <p class="p">Messages are delivered to our email inbox via EmailJS.</p>
+
+          <div id="formNotice" class="notice" style="display:none;"></div>
+
+          <form id="contactForm" class="form" novalidate>
+            <!-- Honeypot -->
+            <input type="text" name="company" autocomplete="off" tabindex="-1" style="display:none;" />
+
+            <div class="form-row">
+              <div class="field">
+                <label for="fullName">Full Name *</label>
+                <input id="fullName" name="fullName" type="text" placeholder="Your name" required />
+              </div>
+              <div class="field">
+                <label for="email">Email *</label>
+                <input id="email" name="email" type="email" placeholder="you@email.com" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="phone">Phone (optional)</label>
+                <input id="phone" name="phone" type="tel" placeholder="+234..." />
+              </div>
+              <div class="field">
+                <label for="service">Service Interested In *</label>
+                <select id="service" name="service" required>
+                  <option value="">Select a service</option>
+                  <option>Website & App Development</option>
+                  <option>Digital Marketing</option>
+                  <option>Human Resource Consultancy</option>
+                  <option>Event Planning & Management</option>
+                  <option>Real Estate Management</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="budget">Budget (optional)</label>
+              <select id="budget" name="budget">
+                <option value="">Select a range</option>
+                <option>Under ₦200k</option>
+                <option>₦200k – ₦500k</option>
+                <option>₦500k – ₦1m</option>
+                <option>₦1m+</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Tell us what you want to build..." required></textarea>
+            </div>
+
+            <button id="submitBtn" class="btn btn-primary" type="submit">Send Message</button>
+          </form>
+
+          <div class="notice" style="margin-top: 14px;">
+            <strong>Email:</strong> <a href="mailto:hello@validpointsolutions.com">hello@validpointsolutions.com</a>
+          </div>
+        </div>
+
+        <!-- WhatsApp block -->
+        <div class="panel reveal reveal-delay-1">
+          <h2 class="h2">Prefer WhatsApp?</h2>
+          <p class="p">Chat with us instantly. We’ll ask a few questions and guide you.</p>
+
+          <div class="card" style="margin-top: 14px;">
+            <div class="badge orange">Fast response</div>
+            <div class="title">Chat on WhatsApp</div>
+            <p class="desc">Click below to open a direct WhatsApp conversation.</p>
+            <div style="margin-top: 12px;">
+              <a class="btn btn-primary" data-whatsapp data-message="Hi ValidPoint Solutions, I’d like to start a project. Please guide me on next steps.">
+                Open WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top: 14px;">
+            <div class="badge">Tip</div>
+            <div class="title">What to send</div>
+            <p class="desc">Share your business name, what you need, your timeline, and any reference links.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+   </section>
+
+  <div class="mid-divider"></div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> ValidPoint Solutions. All rights reserved.</span>
+      <span><a href="mailto:hello@validpointsolutions.com">hello@validpointsolutions.com</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+<!-- EmailJS SDK -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script src="js/contact.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

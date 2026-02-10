@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Website & App Development | ValidPoint Solutions</title>
+  <meta name="description" content="ValidPoint Solutions builds modern websites, web apps, dashboards, and mobile applications—fast, secure, and scalable." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="ValidPoint Solutions Logo" />
+        <div class="name">
+          <strong>ValidPoint Solutions</strong>
+          <span>Digital & Business Solutions</span>
+        </div>
+      </a>
+
+      <div class="nav-links">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="services.html">Services</a>
+        <a data-nav href="development.html">Development</a>
+        <a data-nav href="about.html">About</a>
+        <a data-nav href="industries.html">Industries</a>
+        <a data-nav href="portfolio.html">Portfolio</a>
+        <a data-nav href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <a class="btn btn-outline" data-whatsapp data-message="Hi ValidPoint Solutions, I’m interested in Development services. Please share pricing and timeline.">WhatsApp</a>
+        <a class="btn btn-primary" href="contact.html">Start a Project</a>
+        <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a data-nav href="index.html">Home</a>
+      <a data-nav href="services.html">Services</a>
+      <a data-nav href="development.html">Development</a>
+      <a data-nav href="about.html">About</a>
+      <a data-nav href="industries.html">Industries</a>
+      <a data-nav href="portfolio.html">Portfolio</a>
+      <a data-nav href="contact.html">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="reveal">
+        <div class="kicker">Development</div>
+        <h1 class="h1">Websites & Apps built for performance</h1>
+        <p class="lead">We build clean, fast, and scalable digital products—from websites to dashboards and mobile apps.</p>
+        <div style="margin-top: 16px; display:flex; gap: 10px; flex-wrap: wrap;">
+          <a class="btn btn-primary" href="contact.html">Request a Quote</a>
+          <a class="btn btn-outline" data-whatsapp data-message="Hi ValidPoint Solutions, I want Website/App Development. What info do you need to start?">WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-top: 22px;">
+        <div class="card reveal">
+          <div class="badge orange">Build</div>
+          <div class="title">Websites</div>
+          <p class="desc">Marketing sites, landing pages, and corporate websites that convert and load fast.</p>
+        </div>
+        <div class="card reveal reveal-delay-1">
+          <div class="badge">Build</div>
+          <div class="title">Web Applications</div>
+          <p class="desc">Dashboards, portals, admin panels, and business tools tailored to your workflow.</p>
+        </div>
+        <div class="card reveal reveal-delay-2">
+          <div class="badge">Build</div>
+          <div class="title">Mobile Applications</div>
+          <p class="desc">Modern mobile apps with polished UX and production-ready performance.</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top: 18px;">
+        <div class="panel reveal">
+          <h2 class="h2">What you get</h2>
+          <ul class="ul">
+            <li>Clean UI and consistent UX</li>
+            <li>Fast loading and responsive layouts</li>
+            <li>Secure and maintainable build</li>
+            <li>Professional delivery process</li>
+            <li>Support and improvements after launch</li>
+          </ul>
+        </div>
+        <div class="panel reveal reveal-delay-1">
+          <h2 class="h2">Delivery process</h2>
+          <div class="steps" style="grid-template-columns: 1fr; margin-top: 10px;">
+            <div class="step">
+              <div class="num">1</div>
+              <h4>Discovery</h4>
+              <p>Goals, requirements, and constraints.</p>
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h4>Design</h4>
+              <p>Wireframe + clean UI direction.</p>
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h4>Build</h4>
+              <p>Development and QA testing.</p>
+            </div>
+            <div class="step">
+              <div class="num">4</div>
+              <h4>Launch</h4>
+              <p>Deployment and ongoing support.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-banner reveal" style="margin-top: 22px;">
+        <div>
+          <h3>Want to see what we’ve built?</h3>
+          <p class="p">Explore our portfolio and case studies.</p>
+        </div>
+        <div style="display:flex; gap: 10px; flex-wrap: wrap;">
+          <a class="btn btn-primary" href="portfolio.html">View Portfolio</a>
+          <a class="btn btn-outline" href="contact.html">Contact Us</a>
+        </div>
+      </div>
+    </div>
+   </section>
+
+  <div class="mid-divider"></div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> ValidPoint Solutions. All rights reserved.</span>
+      <span><a href="mailto:hello@validpointsolutions.com">hello@validpointsolutions.com</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

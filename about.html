@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About | ValidPoint Solutions</title>
+  <meta name="description" content="Learn about ValidPoint Solutions: our mission, values, and approach to delivering modern digital and business solutions." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="ValidPoint Solutions Logo" />
+        <div class="name">
+          <strong>ValidPoint Solutions</strong>
+          <span>Digital & Business Solutions</span>
+        </div>
+      </a>
+
+      <div class="nav-links">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="services.html">Services</a>
+        <a data-nav href="development.html">Development</a>
+        <a data-nav href="about.html">About</a>
+        <a data-nav href="industries.html">Industries</a>
+        <a data-nav href="portfolio.html">Portfolio</a>
+        <a data-nav href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <a class="btn btn-outline" data-whatsapp data-message="Hi ValidPoint Solutions, I’d like to request a quote.">WhatsApp</a>
+        <a class="btn btn-primary" href="contact.html">Start a Project</a>
+        <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a data-nav href="index.html">Home</a>
+      <a data-nav href="services.html">Services</a>
+      <a data-nav href="development.html">Development</a>
+      <a data-nav href="about.html">About</a>
+      <a data-nav href="industries.html">Industries</a>
+      <a data-nav href="portfolio.html">Portfolio</a>
+      <a data-nav href="contact.html">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="reveal">
+        <div class="kicker">About</div>
+        <h1 class="h1">A structured team built for execution</h1>
+        <p class="lead">
+          ValidPoint Solutions delivers modern digital products and business support services with a focus on clarity, quality, and outcomes.
+        </p>
+      </div>
+
+      <div class="split" style="margin-top: 22px;">
+        <div class="panel reveal">
+          <h2 class="h2">Mission</h2>
+          <p class="p">
+            To help businesses grow through high-quality digital solutions and operational support—delivered with professionalism and consistency.
+          </p>
+          <div style="margin-top: 16px;">
+            <span class="badge orange">Execution</span>
+            <span class="badge">Quality</span>
+            <span class="badge">Growth</span>
+          </div>
+        </div>
+
+        <div class="panel reveal reveal-delay-1">
+          <h2 class="h2">Vision</h2>
+          <p class="p">
+            To be a trusted partner for companies seeking modern digital delivery and reliable business support across industries.
+          </p>
+          <div style="margin-top: 16px;">
+            <span class="badge">Trust</span>
+            <span class="badge orange">Modern</span>
+            <span class="badge">Impact</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal" style="margin-top: 28px;">
+        <div class="kicker">Values</div>
+        <h2 class="h2">What we stand for</h2>
+        <p class="p">The principles that guide how we build, communicate, and deliver.</p>
+      </div>
+
+      <div class="grid-3" style="margin-top: 18px;">
+        <div class="card reveal">
+          <div class="badge orange">Value</div>
+          <div class="title">Clarity</div>
+          <p class="desc">Clear communication, clear process, clear delivery.</p>
+        </div>
+        <div class="card reveal reveal-delay-1">
+          <div class="badge">Value</div>
+          <div class="title">Quality</div>
+          <p class="desc">We focus on strong design, clean builds, and solid outcomes.</p>
+        </div>
+        <div class="card reveal reveal-delay-2">
+          <div class="badge">Value</div>
+          <div class="title">Accountability</div>
+          <p class="desc">We take ownership of delivery and support improvements after launch.</p>
+        </div>
+      </div>
+
+      <div class="cta-banner reveal" style="margin-top: 22px;">
+        <div>
+          <h3>Want to work with us?</h3>
+          <p class="p">Tell us what you want to build and we’ll respond with a clear plan.</p>
+        </div>
+        <div style="display:flex; gap: 10px; flex-wrap: wrap;">
+          <a class="btn btn-primary" href="contact.html">Contact Us</a>
+          <a class="btn btn-outline" data-whatsapp data-message="Hi ValidPoint Solutions, I’d like to discuss a project.">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+   </section>
+
+  <div class="mid-divider"></div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> ValidPoint Solutions. All rights reserved.</span>
+      <span><a href="mailto:hello@validpointsolutions.com">hello@validpointsolutions.com</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>
